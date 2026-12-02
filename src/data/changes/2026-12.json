@@ -1,0 +1,35 @@
+[
+  {
+    "day": "2026-12-02",
+    "collection": "decorations",
+    "id": 1272,
+    "type": "Item Updated",
+    "name": "Gardener's Greenhouse",
+    "changes": [
+      {
+        "field": "recipe",
+        "before": null,
+        "after": {
+          "type": "Homestead Decoration",
+          "rating": 0,
+          "source": "Recipe sheet",
+          "id": 15800,
+          "sheet": "Black Lion Gardener's Greenhouse Recipe",
+          "disciplines": "Handiworker",
+          "ingredients": [
+            {
+              "slot": 1,
+              "quantity": 10,
+              "item": "Refined Homestead Fiber"
+            },
+            {
+              "slot": 2,
+              "quantity": 10,
+              "item": "Refined Homestead Wood"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

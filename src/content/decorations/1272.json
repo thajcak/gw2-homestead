@@ -7,5 +7,27 @@
   ],
   "icon": "decorations/1272/icon.png",
   "iconSource": "https://render.guildwars2.com/file/C2E194CFD81694B6F0091704D73018A9660578CA/3832962.png",
-  "added": "2026-11-10"
+  "added": "2026-11-10",
+  "wikiTitle": "Gardener's Greenhouse",
+  "recipe": {
+    "type": "Homestead Decoration",
+    "rating": 0,
+    "source": "Recipe sheet",
+    "id": 15800,
+    "sheet": "Black Lion Gardener's Greenhouse Recipe",
+    "disciplines": "Handiworker",
+    "ingredients": [
+      {
+        "slot": 1,
+        "quantity": 10,
+        "item": "Refined Homestead Fiber"
+      },
+      {
+        "slot": 2,
+        "quantity": 10,
+        "item": "Refined Homestead Wood"
+      }
+    ]
+  },
+  "previewMissingSince": "2026-12-02"
 }
