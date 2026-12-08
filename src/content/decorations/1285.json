@@ -7,5 +7,28 @@
   ],
   "icon": "decorations/1285/icon.png",
   "iconSource": "https://render.guildwars2.com/file/937895FA0DE345237BABD29C01CF064C08F93C44/3845912.png",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "wikiTitle": "Monument Brazier Column (Handiwork)",
+  "recipe": {
+    "type": "Homestead Decoration",
+    "rating": 400,
+    "source": "recipe sheet",
+    "id": 15812,
+    "name": "Monument Brazier Column",
+    "sheet": "Recipe: Monument Brazier Column",
+    "disciplines": "Handiworker",
+    "ingredients": [
+      {
+        "slot": 1,
+        "quantity": 25,
+        "item": "Refined Homestead Metal"
+      },
+      {
+        "slot": 2,
+        "quantity": 1,
+        "item": "Monumental Token"
+      }
+    ]
+  },
+  "previewMissingSince": "2026-12-08"
 }

@@ -7,5 +7,28 @@
   ],
   "icon": "decorations/1281/icon.png",
   "iconSource": "https://render.guildwars2.com/file/D1CBA120DB247B5DB2D9DD03CA7AAB58E115733E/3845911.png",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "wikiTitle": "Monument Brazier—Unlit (Handiwork)",
+  "recipe": {
+    "type": "Homestead Decoration",
+    "rating": 400,
+    "source": "recipe sheet",
+    "id": 15843,
+    "name": "Monument Brazier—Unlit",
+    "sheet": "Recipe: Monument Brazier—Unlit",
+    "disciplines": "Handiworker",
+    "ingredients": [
+      {
+        "slot": 1,
+        "quantity": 1,
+        "item": "Refined Homestead Metal"
+      },
+      {
+        "slot": 2,
+        "quantity": 1,
+        "item": "Monumental Token"
+      }
+    ]
+  },
+  "previewMissingSince": "2026-12-08"
 }
