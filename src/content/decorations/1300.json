@@ -8,5 +8,33 @@
   ],
   "icon": "decorations/1300/icon.png",
   "iconSource": "https://render.guildwars2.com/file/5CCE6161AED809601168367BEDF7C531DAEBFD01/3845921.png",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "wikiTitle": "Infinirarium Drape (Handiwork)",
+  "recipe": {
+    "type": "Homestead Decoration",
+    "rating": 225,
+    "source": "recipe sheet",
+    "id": 15833,
+    "name": "Infinirarium Drape",
+    "sheet": "Recipe: Infinirarium Drape",
+    "disciplines": "Handiworker",
+    "ingredients": [
+      {
+        "slot": 1,
+        "quantity": 5,
+        "item": "Refined Homestead Fiber"
+      },
+      {
+        "slot": 2,
+        "quantity": 30,
+        "item": "Snowflake"
+      },
+      {
+        "slot": 3,
+        "quantity": 10,
+        "item": "Bolt of Cotton"
+      }
+    ]
+  },
+  "previewMissingSince": "2026-12-09"
 }

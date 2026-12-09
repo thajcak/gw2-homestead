@@ -522,6 +522,28 @@
   {
     "day": "2026-12-09",
     "collection": "decorations",
+    "id": 1283,
+    "type": "Item Updated",
+    "name": "Monument Wall A",
+    "changes": [
+      {
+        "field": "image",
+        "before": null,
+        "after": "https://wiki.guildwars2.com/images/7/7a/Monument_Wall_A.jpg"
+      },
+      {
+        "field": "views",
+        "before": [],
+        "after": [
+          "https://wiki.guildwars2.com/images/0/06/Monument_Wall_A_front.jpg",
+          "https://wiki.guildwars2.com/images/e/e2/Monument_Wall_A_side.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
     "id": 1284,
     "type": "Item Updated",
     "name": "Monument Wall B",
@@ -573,6 +595,162 @@
           "https://wiki.guildwars2.com/images/b/b4/Monument_Brazier_bottom.jpg",
           "https://wiki.guildwars2.com/images/0/03/Monument_Brazier_night.jpg"
         ]
+      }
+    ]
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
+    "id": 1288,
+    "type": "Item Updated",
+    "name": "Infinirarium Canopy",
+    "changes": [
+      {
+        "field": "recipe",
+        "before": null,
+        "after": {
+          "type": "Homestead Decoration",
+          "rating": 400,
+          "source": "recipe sheet",
+          "id": 15831,
+          "name": "Infinirarium Canopy",
+          "sheet": "Recipe: Infinirarium Canopy",
+          "disciplines": "Handiworker",
+          "ingredients": [
+            {
+              "slot": 1,
+              "quantity": 20,
+              "item": "Refined Homestead Metal"
+            },
+            {
+              "slot": 2,
+              "quantity": 200,
+              "item": "Snowflake"
+            },
+            {
+              "slot": 3,
+              "quantity": 100,
+              "item": "Bolt of Gossamer"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
+    "id": 1291,
+    "type": "Item Updated",
+    "name": "Toxx Plush",
+    "changes": [
+      {
+        "field": "recipe",
+        "before": null,
+        "after": {
+          "type": "Homestead Decoration",
+          "rating": 400,
+          "source": "recipe sheet",
+          "id": 15847,
+          "name": "Toxx Plush",
+          "sheet": "Recipe: Toxx Plush",
+          "disciplines": "Handiworker",
+          "ingredients": [
+            {
+              "slot": 1,
+              "quantity": 10,
+              "item": "Refined Homestead Fiber"
+            },
+            {
+              "slot": 2,
+              "quantity": 200,
+              "item": "Snowflake"
+            },
+            {
+              "slot": 3,
+              "quantity": 200,
+              "item": "Orichalcum Ingot"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
+    "id": 1297,
+    "type": "Item Updated",
+    "name": "Infinirarium Star Drape",
+    "changes": [
+      {
+        "field": "recipe",
+        "before": null,
+        "after": {
+          "type": "Homestead Decoration",
+          "rating": 225,
+          "source": "recipe sheet",
+          "id": 15824,
+          "name": "Infinirarium Star Drape",
+          "sheet": "Recipe: Infinirarium Star Drape",
+          "disciplines": "Handiworker",
+          "ingredients": [
+            {
+              "slot": 1,
+              "quantity": 5,
+              "item": "Refined Homestead Fiber"
+            },
+            {
+              "slot": 2,
+              "quantity": 30,
+              "item": "Snowflake"
+            },
+            {
+              "slot": 3,
+              "quantity": 10,
+              "item": "Bolt of Cotton"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
+    "id": 1300,
+    "type": "Item Updated",
+    "name": "Infinirarium Drape",
+    "changes": [
+      {
+        "field": "recipe",
+        "before": null,
+        "after": {
+          "type": "Homestead Decoration",
+          "rating": 225,
+          "source": "recipe sheet",
+          "id": 15833,
+          "name": "Infinirarium Drape",
+          "sheet": "Recipe: Infinirarium Drape",
+          "disciplines": "Handiworker",
+          "ingredients": [
+            {
+              "slot": 1,
+              "quantity": 5,
+              "item": "Refined Homestead Fiber"
+            },
+            {
+              "slot": 2,
+              "quantity": 30,
+              "item": "Snowflake"
+            },
+            {
+              "slot": 3,
+              "quantity": 10,
+              "item": "Bolt of Cotton"
+            }
+          ]
+        }
       }
     ]
   },

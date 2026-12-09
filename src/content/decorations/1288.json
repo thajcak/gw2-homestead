@@ -8,5 +8,33 @@
   ],
   "icon": "decorations/1288/icon.png",
   "iconSource": "https://render.guildwars2.com/file/A41D640F617817D76576E7BFBA9C1F7F3B093D1C/3845920.png",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "wikiTitle": "Infinirarium Canopy (Handiwork)",
+  "recipe": {
+    "type": "Homestead Decoration",
+    "rating": 400,
+    "source": "recipe sheet",
+    "id": 15831,
+    "name": "Infinirarium Canopy",
+    "sheet": "Recipe: Infinirarium Canopy",
+    "disciplines": "Handiworker",
+    "ingredients": [
+      {
+        "slot": 1,
+        "quantity": 20,
+        "item": "Refined Homestead Metal"
+      },
+      {
+        "slot": 2,
+        "quantity": 200,
+        "item": "Snowflake"
+      },
+      {
+        "slot": 3,
+        "quantity": 100,
+        "item": "Bolt of Gossamer"
+      }
+    ]
+  },
+  "previewMissingSince": "2026-12-09"
 }
