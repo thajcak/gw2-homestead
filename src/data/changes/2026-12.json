@@ -443,6 +443,29 @@
   {
     "day": "2026-12-09",
     "collection": "decorations",
+    "id": 1279,
+    "type": "Item Updated",
+    "name": "Monument Eagle",
+    "changes": [
+      {
+        "field": "image",
+        "before": null,
+        "after": "https://wiki.guildwars2.com/images/0/0c/Monument_Eagle.jpg"
+      },
+      {
+        "field": "views",
+        "before": [],
+        "after": [
+          "https://wiki.guildwars2.com/images/5/5d/Monument_Eagle_front.jpg",
+          "https://wiki.guildwars2.com/images/2/25/Monument_Eagle_side.jpg",
+          "https://wiki.guildwars2.com/images/c/c0/Monument_Eagle_back.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
     "id": 1283,
     "type": "Item Updated",
     "name": "Monument Wall A",
