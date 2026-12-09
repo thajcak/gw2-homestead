@@ -7,5 +7,28 @@
   ],
   "icon": "decorations/1284/icon.png",
   "iconSource": "https://render.guildwars2.com/file/3466CEAD04A2BCB7B6B2F059D5BA96E707D5066A/3845916.png",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "wikiTitle": "Monument Wall B (Handiwork)",
+  "recipe": {
+    "type": "Homestead Decoration",
+    "rating": 400,
+    "source": "recipe sheet",
+    "id": 15806,
+    "name": "Monument Wall B",
+    "sheet": "Recipe: Monument Wall B",
+    "disciplines": "Handiworker",
+    "ingredients": [
+      {
+        "slot": 1,
+        "quantity": 25,
+        "item": "Refined Homestead Metal"
+      },
+      {
+        "slot": 2,
+        "quantity": 1,
+        "item": "Monumental Token"
+      }
+    ]
+  },
+  "previewMissingSince": "2026-12-09"
 }

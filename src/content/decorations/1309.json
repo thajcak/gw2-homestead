@@ -7,5 +7,28 @@
   ],
   "icon": "decorations/1309/icon.png",
   "iconSource": "https://render.guildwars2.com/file/A2262F0901F757023B1A63181B225C32B852A84D/3845914.png",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "wikiTitle": "Monument Eagle Column (Handiwork)",
+  "recipe": {
+    "type": "Homestead Decoration",
+    "rating": 400,
+    "source": "recipe sheet",
+    "id": 15810,
+    "name": "Monument Eagle Column",
+    "sheet": "Recipe: Monument Eagle Column",
+    "disciplines": "Handiworker",
+    "ingredients": [
+      {
+        "slot": 1,
+        "quantity": 25,
+        "item": "Refined Homestead Metal"
+      },
+      {
+        "slot": 2,
+        "quantity": 1,
+        "item": "Monumental Token"
+      }
+    ]
+  },
+  "previewMissingSince": "2026-12-09"
 }

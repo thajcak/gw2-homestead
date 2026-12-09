@@ -439,5 +439,141 @@
     "id": 1310,
     "type": "New Item",
     "name": "Legend's Monument Banner—Season 1"
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
+    "id": 1283,
+    "type": "Item Updated",
+    "name": "Monument Wall A",
+    "changes": [
+      {
+        "field": "recipe",
+        "before": null,
+        "after": {
+          "type": "Homestead Decoration",
+          "rating": 400,
+          "source": "recipe sheet",
+          "id": 15837,
+          "name": "Monument Wall A",
+          "sheet": "Recipe: Monument Wall A",
+          "disciplines": "Handiworker",
+          "ingredients": [
+            {
+              "slot": 1,
+              "quantity": 25,
+              "item": "Refined Homestead Metal"
+            },
+            {
+              "slot": 2,
+              "quantity": 1,
+              "item": "Monumental Token"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
+    "id": 1284,
+    "type": "Item Updated",
+    "name": "Monument Wall B",
+    "changes": [
+      {
+        "field": "recipe",
+        "before": null,
+        "after": {
+          "type": "Homestead Decoration",
+          "rating": 400,
+          "source": "recipe sheet",
+          "id": 15806,
+          "name": "Monument Wall B",
+          "sheet": "Recipe: Monument Wall B",
+          "disciplines": "Handiworker",
+          "ingredients": [
+            {
+              "slot": 1,
+              "quantity": 25,
+              "item": "Refined Homestead Metal"
+            },
+            {
+              "slot": 2,
+              "quantity": 1,
+              "item": "Monumental Token"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
+    "id": 1302,
+    "type": "Item Updated",
+    "name": "Monument Wall C",
+    "changes": [
+      {
+        "field": "recipe",
+        "before": null,
+        "after": {
+          "type": "Homestead Decoration",
+          "rating": 400,
+          "source": "recipe sheet",
+          "id": 15848,
+          "name": "Monument Wall C",
+          "sheet": "Recipe: Monument Wall C",
+          "disciplines": "Handiworker",
+          "ingredients": [
+            {
+              "slot": 1,
+              "quantity": 25,
+              "item": "Refined Homestead Metal"
+            },
+            {
+              "slot": 2,
+              "quantity": 1,
+              "item": "Monumental Token"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "day": "2026-12-09",
+    "collection": "decorations",
+    "id": 1309,
+    "type": "Item Updated",
+    "name": "Monument Eagle Column",
+    "changes": [
+      {
+        "field": "recipe",
+        "before": null,
+        "after": {
+          "type": "Homestead Decoration",
+          "rating": 400,
+          "source": "recipe sheet",
+          "id": 15810,
+          "name": "Monument Eagle Column",
+          "sheet": "Recipe: Monument Eagle Column",
+          "disciplines": "Handiworker",
+          "ingredients": [
+            {
+              "slot": 1,
+              "quantity": 25,
+              "item": "Refined Homestead Metal"
+            },
+            {
+              "slot": 2,
+              "quantity": 1,
+              "item": "Monumental Token"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
